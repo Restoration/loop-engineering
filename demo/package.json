@@ -1,0 +1,11 @@
+{
+  "name": "todo-cli",
+  "version": "0.1.0",
+  "description": "Tiny zero-dependency Node.js TODO CLI",
+  "type": "module",
+  "bin": { "todo": "./todo.js" },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
