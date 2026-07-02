@@ -3,7 +3,9 @@
 > Fuel for the `loop-dev` autonomous loop. Each iteration takes the first task under
 > **Pending**. Keep tasks small (≈ <1 hr) and give each a verifiable done-check.
 >
-> States: `- [ ]` pending · `- [x]` done · `- [!]` blocked (needs human input)
+> States: `- [ ]` pending · `- [x]` done · `- [!]` blocked (needs human input).
+> Tasks live under the section matching their state — a task that blocks moves
+> from **Pending** to **Blocked**; move it back to Pending to retry it.
 
 ## Goal
 

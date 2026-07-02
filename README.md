@@ -60,7 +60,7 @@ Per-app loop state lives in `<app>/.loop/`:
 ### 1. Scaffold a new app (INIT)
 
 ```
-loop-dev <dir>          # e.g. loop-dev demo
+/loop-dev <dir>         # e.g. /loop-dev demo
 ```
 
 First run on a target with no `.loop/` enters **INIT mode**: it creates
@@ -75,9 +75,9 @@ Open `<dir>/.loop/BACKLOG.md`, adjust tasks/order, and add any project rules to
 ### 3. Run the loop
 
 ```
-/loop loop-dev          # continuous, model self-paced (high autonomy)
-/loop 15m loop-dev      # fixed 15-min cadence (CI-style)
-loop-dev <dir>          # run exactly ONE iteration by hand
+/loop /loop-dev         # continuous, model self-paced (high autonomy)
+/loop 15m /loop-dev     # fixed 15-min cadence (CI-style)
+/loop-dev <dir>         # run exactly ONE iteration by hand
 ```
 
 The loop runs until the backlog empties (it writes a `## MILESTONE` note and stops)
